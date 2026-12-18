@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de Confidentialité / Privacy Policy — Pulsora</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="nav">
+      <a class="brand" href="index.html">
+        <img src="assets/app-icon.png" alt="Pulsora" />
+        <span>Pulsora</span>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html">Accueil / Home</a>
+        <a href="terms.html">CGU / Terms</a>
+        <button class="lang-switch" onclick="document.body.classList.toggle('lang-en')">FR / EN</button>
+      </div>
+    </header>
+
+    <main class="legal-doc">
+      <div data-lang="fr">
+        <h1>Politique de Confidentialité (100 % On-Device)</h1>
+        <p>Dernière mise à jour : Décembre 2026</p>
+
+        <h2>1. Principe Fondamental : Zéro Serveur Biométrique</h2>
+        <p>Pulsora a été architecturé dès sa conception selon le principe de <strong>confidentialité biométrique absolue</strong>. Nous n'exploitons aucun serveur cloud stockant vos données physiologiques, vos battements cardiaques ou vos habitudes de sommeil.</p>
+
+        <h2>2. Données Apple Santé (HealthKit — Conformité Apple Guideline 5.1.3)</h2>
+        <ul>
+          <li>Avec votre accord explicite et contextualisé, Pulsora lit localement votre fréquence cardiaque (FC) et la variabilité de la fréquence cardiaque (VFC / SDNN) pour moduler le moteur audio génératif en direct, et écrit vos sessions complétées sous forme de <em>Minutes de Pleine Conscience</em> (<code>HKCategoryTypeIdentifier.mindfulSession</code>).</li>
+          <li>Vos données HealthKit ne quittent <strong>jamais</strong> votre iPhone, iPad ou Apple Watch (à l'exception de votre propre synchronisation chiffrée bout-en-bout Apple iCloud si vous l'avez activée sur votre compte Apple).</li>
+          <li>Aucune donnée HealthKit n'est jamais utilisée à des fins publicitaires, de profilage marketing, d'entraînement externe ou transmise à des courtiers de données ou SDK tiers.</li>
+        </ul>
+
+        <h2>3. Capteur Optique PPG Caméra au Doigt</h2>
+        <ul>
+          <li>Lorsque vous lancez une session de cohérence cardiaque sans Apple Watch, Pulsora analyse uniquement la moyenne lumineuse rouge d'une zone centrale de 64×64 pixels à 30 images/seconde en mémoire vive (RAM), puis détruit instantanément chaque trame mémoire.</li>
+          <li><strong>Aucune photo, aucune image et aucune vidéo n'est jamais enregistrée sur disque ni envoyée sur le réseau.</strong></li>
+        </ul>
+
+        <h2>4. Achats &amp; Télémétrie Anonyme RGPD</h2>
+        <p>Les abonnements et l'achat unique sont gérés nativement par Apple via <strong>StoreKit 2</strong> (nous n'avons jamais accès à vos coordonnées bancaires). Seuls des compteurs techniques agrégés non-identifiants (sans aucune donnée biométrique ni HealthKit) peuvent être utilisés pour vérifier la stabilité de l'application.</p>
+
+        <h2>5. Vos Droits &amp; Suppression</h2>
+        <p>Toutes vos sessions étant stockées localement sur votre appareil via <code>SwiftData</code> et dans votre application Apple Santé, vous pouvez les consulter ou les supprimer intégralement et instantanément en supprimant l'application ou depuis Réglages iOS &gt; Santé &gt; Accès aux données.</p>
+      </div>
+
+      <div data-lang="en">
+        <h1>Privacy Policy (100% On-Device Architecture)</h1>
+        <p>Last updated: December 2026</p>
+
+        <h2>1. Core Principle: Zero Biometric Cloud Servers</h2>
+        <p>Pulsora is engineered from the ground up for <strong>absolute biometric privacy</strong>. We operate zero cloud servers storing your physiological signals, heart rate, or sleep sessions.</p>
+
+        <h2>2. Apple Health (HealthKit — Apple Guideline 5.1.3 Compliance)</h2>
+        <ul>
+          <li>Only upon your explicit, contextual consent, Pulsora locally reads Heart Rate and Heart Rate Variability (HRV / SDNN) to adapt procedural soundscapes in real time, and writes completed sessions as <em>Mindful Minutes</em> (<code>HKCategoryTypeIdentifier.mindfulSession</code>).</li>
+          <li>Your HealthKit data <strong>never leaves your Apple devices</strong> (outside of Apple's own end-to-end encrypted iCloud sync managed by your personal Apple Account).</li>
+          <li>HealthKit data is never shared with third parties, advertising networks, analytics brokers, or external AI services.</li>
+        </ul>
+
+        <h2>3. Fingertip Camera PPG Optical Sensor</h2>
+        <ul>
+          <li>When measuring cardiac coherence without an Apple Watch, Pulsora computes only the scalar average red channel intensity of a 64×64 center crop in volatile RAM at 30 fps and immediately discards every pixel buffer.</li>
+          <li><strong>Zero photos, images, or videos are ever recorded, stored, or transmitted.</strong></li>
+        </ul>
+
+        <h2>4. StoreKit 2 Purchases &amp; Your Control</h2>
+        <p>All transactions are processed directly by Apple via <strong>StoreKit 2</strong>. Because your Nervous System Journal resides locally on your device in <code>SwiftData</code> and Apple Health, you retain 100% ownership and can delete all data instantly at any time.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

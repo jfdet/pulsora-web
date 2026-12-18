@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pulsora — Studio Sonore Génératif & Biofeedback Cardiaque Temps Réel (iOS & Apple Watch)</title>
+  <meta name="description" content="Le premier paysage sonore vivant 100 % On-Device qui s'accorde en temps réel à votre cœur (Apple Watch ou capteur PPG caméra iPhone) pour le Deep Focus TDAH, la Cohérence Cardiaque et le Sommeil." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="nav">
+      <a class="brand" href="index.html">
+        <img src="assets/app-icon.png" alt="Pulsora App Icon" />
+        <span>Pulsora</span>
+      </a>
+      <div class="nav-actions">
+        <a href="privacy.html"><span data-lang="fr">Confidentialité</span><span data-lang="en">Privacy</span></a>
+        <a href="terms.html"><span data-lang="fr">CGU &amp; Bien-être</span><span data-lang="en">Terms &amp; Wellness</span></a>
+        <button class="lang-switch" onclick="toggleLang()" id="langBtn">FR / EN</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <img class="hero-icon" src="assets/app-icon.png" alt="Pulsora Bioluminescent Wave Icon" />
+      <div>
+        <span class="pill-badge" data-lang="fr">iPhone · iPad · Apple Watch · 100 % On-Device · Zéro Serveur Cloud</span>
+        <span class="pill-badge" data-lang="en">iPhone · iPad · Apple Watch · 100% On-Device · Zero Cloud Tracking</span>
+      </div>
+
+      <h1 data-lang="fr">
+        Le premier son vivant qui s'accorde à <span class="gradient-text">votre cœur et à votre cerveau.</span>
+      </h1>
+      <h1 data-lang="en">
+        The first living soundscape tuned in real time to <span class="gradient-text">your heart and brain.</span>
+      </h1>
+
+      <p class="lead" data-lang="fr">
+        Contrairement aux boucles MP3 statiques, Pulsora synthétise chaque onde acoustique en temps réel (`AVAudioEngine`) et referme la boucle biofeedback sur votre variabilité cardiaque — avec votre <strong>Apple Watch</strong> ou simplement <strong>votre doigt sur la caméra de l'iPhone</strong>.
+      </p>
+      <p class="lead" data-lang="en">
+        Unlike static MP3 loops, Pulsora synthesizes every acoustic wave procedurally in real time (`AVAudioEngine`) in a closed biofeedback loop with your heart rate variability — via <strong>Apple Watch</strong> or simply <strong>your fingertip on the iPhone camera</strong>.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn-primary" href="#pricing">
+          <span data-lang="fr">Essayer 7 jours gratuitement sur l'App Store</span>
+          <span data-lang="en">Start 7-Day Free Trial on the App Store</span>
+        </a>
+        <a class="btn-secondary" href="#features">
+          <span data-lang="fr">Découvrir les 4 moteurs bio-adaptatifs</span>
+          <span data-lang="en">Explore the 4 Bio-Adaptive Engines</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="features" class="grid-3">
+      <article class="card">
+        <div class="metric-highlight">Watch + PPG</div>
+        <h3 data-lang="fr">Biofeedback Universel (Avec ou Sans Montre)</h3>
+        <h3 data-lang="en">Universal Biofeedback (Watch or Camera PPG)</h3>
+        <p data-lang="fr">Streaming FC temps réel via Apple Watch ou lecture optique PPG au bout du doigt (passe-bande 0.7–3.5 Hz, torche douce 8 %) pour 100 % des utilisateurs iPhone.</p>
+        <p data-lang="en">Live wrist HR streaming via Apple Watch, or fingertip optical PPG (0.7–3.5 Hz band-pass, gentle 8% torch) so 100% of iPhone users experience closed-loop biofeedback.</p>
+      </article>
+
+      <article class="card">
+        <div class="metric-highlight">0 MP3 · ∞</div>
+        <h3 data-lang="fr">Synthèse DSP 100 % Procédurale</h3>
+        <h3 data-lang="en">100% Procedural DSP Synthesis</h3>
+        <p data-lang="fr">Bruit brun velouté, pluie rose, feu crépitant, accords Markov jamais répétitifs, battements binauraux au casque et modulation neuronale 14 Hz TDAH sur haut-parleur.</p>
+        <p data-lang="en">Velvet brown noise, organic pink rain, crackling hearth, non-repeating Markov chords, headphone binaural beats, and 14 Hz speaker amplitude modulation for ADHD focus.</p>
+      </article>
+
+      <article class="card">
+        <div class="metric-highlight">-9 bpm · +42 %</div>
+        <h3 data-lang="fr">Guidage Yeux Fermés &amp; Preuve Mesurable</h3>
+        <h3 data-lang="en">Eyes-Closed Haptics &amp; Measurable Proof</h3>
+        <p data-lang="fr">Rampes tactiles CoreHaptics &amp; Taptic Engine pour respirer sans fixer l'écran, suivies d'un Score de Résonance (0–100), delta BPM/RMSSD et Minutes de Pleine Conscience Apple Santé.</p>
+        <p data-lang="en">CoreHaptics &amp; Watch Taptic ramps let you breathe eyes closed, followed by your 0–100 Resonance Score, before/after BPM &amp; RMSSD delta, and Apple Health Mindful Minutes.</p>
+      </article>
+    </section>
+
+    <section class="grid-2">
+      <article class="card">
+        <h3 data-lang="fr">1. Cohérence Cardiaque &amp; Redescente Express (3–10 min)</h3>
+        <h3 data-lang="en">1. Cardiac Coherence &amp; Rapid Calm (3–10 min)</h3>
+        <p data-lang="fr">Protocoles Résonance 5,5 cycles/min, Équilibre 5-5, Box Breathing 4-4-4-4, Apaisement 4-7-8 et Soupir Physiologique. L'accord harmonique s'enrichit à mesure que votre onde cardiaque devient sinusoïdale.</p>
+        <p data-lang="en">5.5 breaths/min Resonance, 5-5 Balance, 4-4-4-4 Box Breathing, 4-7-8 Calm, and Physiological Sigh. Harmonic voicings bloom as your cardiac RSA wave locks into resonance.</p>
+      </article>
+
+      <article class="card">
+        <h3 data-lang="fr">2. Deep Focus &amp; Anti-Dispersion TDAH</h3>
+        <h3 data-lang="en">2. Deep Focus &amp; ADHD Anti-Distraction</h3>
+        <p data-lang="fr">Pomodoro neuronal 25 / 45 / 90 min ou infini avec montée progressive sur 3 minutes, Dynamic Island Live Activity et raccourci direct sur le Bouton Action de l'iPhone.</p>
+        <p data-lang="en">25 / 45 / 90 min or infinite neural Pomodoro with a 3-minute focus ramp, Dynamic Island Live Activity, and instant iPhone Action Button launch.</p>
+      </article>
+
+      <article class="card">
+        <h3 data-lang="fr">3. Marche &amp; Mouvement Flow</h3>
+        <h3 data-lang="en">3. Walk &amp; Movement Flow</h3>
+        <p data-lang="fr">Synchronise subtilement la pulsation harmonique sur votre cadence de pas réelle (`CoreMotion`) pour transformer chaque marche en méditation active.</p>
+        <p data-lang="en">Subtly locks harmonic pulsation to your real-time walking cadence (`CoreMotion`), turning daily walks into effortless active flow.</p>
+      </article>
+
+      <article class="card">
+        <h3 data-lang="fr">4. Sommeil OLED Noir Pur &amp; Smart Fade-Out</h3>
+        <h3 data-lang="en">4. Pure Black OLED Sleep &amp; Smart Fade-Out</h3>
+        <p data-lang="fr">Fondu fréquentiel vers les ondes Delta 2 Hz et le bruit brun profond, écran OLED #000000 éteint, et extinction automatique dès que l'Apple Watch détecte l'endormissement.</p>
+        <p data-lang="en">Gradual descent into 2 Hz Delta waves and deep brown noise, true #000000 OLED blackout screen, and automatic fade-out when Apple Watch detects sleep onset.</p>
+      </article>
+    </section>
+
+    <section id="pricing">
+      <h2 style="text-align:center; font-size:2rem; margin-top:20px;" data-lang="fr">Tarification Transparente · Partage Familial Inclus</h2>
+      <h2 style="text-align:center; font-size:2rem; margin-top:20px;" data-lang="en">Transparent Pricing · Family Sharing Included</h2>
+
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3 data-lang="fr">Gratuit</h3>
+          <h3 data-lang="en">Free Tier</h3>
+          <div class="price-tag">0 €</div>
+          <p data-lang="fr">Cohérence classique 5-5 (3 min), paysage Deep Focus 25 min, guidage yeux fermés et aperçu du score de résonance.</p>
+          <p data-lang="en">Classic 5-5 Coherence (3 min), 25-min Deep Focus soundscape, eyes-closed haptics, and session score preview.</p>
+        </div>
+
+        <div class="price-card featured">
+          <span class="pill-badge" data-lang="fr">MEILLEURE OFFRE · 7 JOURS GRATUITS</span>
+          <span class="pill-badge" data-lang="en">BEST VALUE · 7-DAY FREE TRIAL</span>
+          <h3 data-lang="fr">Pulsora Pro Annuel</h3>
+          <h3 data-lang="en">Pulsora Pro Yearly</h3>
+          <div class="price-tag">49,99 €<span style="font-size:1rem;font-weight:500;">/an</span></div>
+          <p data-lang="fr">Moins de 1 €/semaine (2× moins cher qu'Endel). Biofeedback Watch &amp; Caméra PPG illimité, tous les protocoles respiratoires, Sommeil Smart Fade-Out &amp; Journal VFC complet.</p>
+          <p data-lang="en">Under €1/week (half the cost of Endel). Unlimited Watch &amp; Camera PPG biofeedback, all breathing protocols, Smart Sleep Fade-Out &amp; full HRV Journal.</p>
+        </div>
+
+        <div class="price-card">
+          <h3 data-lang="fr">Mensuel ou Accès à Vie</h3>
+          <h3 data-lang="en">Monthly or Lifetime</h3>
+          <div class="price-tag">7,99 €<span style="font-size:1rem;font-weight:500;">/m</span> · 89,99 €</div>
+          <p data-lang="fr">Flexibilité mensuelle sans engagement ou Achat Unique Lifetime (89,99 €) avec Partage Familial Apple activé.</p>
+          <p data-lang="en">Cancel-anytime monthly plan or one-time Lifetime unlock (€89.99) with Apple Family Sharing enabled.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="disclaimer-banner">
+      <strong data-lang="fr">Avertissement Bien-être (Non-Médical) :</strong>
+      <strong data-lang="en">Non-Medical Wellness Disclaimer:</strong>
+      <span data-lang="fr">Pulsora est un outil de bien-être général, de relaxation respiratoire et d'aide à la concentration. Les mesures optiques de pouls (PPG), de variabilité (VFC / RMSSD) et le score de cohérence sont traitées 100 % localement sur votre appareil et ne constituent en aucun cas un dispositif médical, un diagnostic ou un avis médical.</span>
+      <span data-lang="en">Pulsora is a general wellness, breathing relaxation, and focus support application. Optical pulse (PPG), heart rate variability (HRV / RMSSD), and coherence scores are processed 100% locally on your device and are not medical measurements, diagnostics, or medical advice.</span>
+    </div>
+
+    <footer>
+      <p>© 2026 Pulsora Studio · 100 % On-Device Bio-Acoustic Synthesis · <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms &amp; Medical Disclaimer</a></p>
+    </footer>
+  </div>
+
+  <script>
+    function toggleLang() {
+      document.body.classList.toggle('lang-en');
+    }
+  </script>
+</body>
+</html>
